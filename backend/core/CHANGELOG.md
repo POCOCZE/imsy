@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/POCOCZE/imsy/compare/backend/core/v1.1.1...backend/core/v1.1.2) (2026-12-23)
+
+
+### Bug Fixes
+
+* :bug: commented empty report warning log ([479bbb5](https://github.com/POCOCZE/imsy/commit/479bbb5b0617cf537fbdf0d4c20dd4e5abbf41fc))
+
 ## [1.1.1](https://github.com/POCOCZE/imsy/compare/backend/core/v1.1.0...backend/core/v1.1.1) (2026-11-20)
 
 
