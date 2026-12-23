@@ -26,7 +26,7 @@ func GetReportHandler(store IncidentStorage, log *slog.Logger) http.HandlerFunc 
 		if err != nil {
 			w.WriteHeader(http.StatusUnprocessableEntity)
 			EncodeJSON(w, map[string]string{"message": fmt.Sprintf("%s", err)}, "", logger)
-			logger.Warn(fmt.Sprintf("failed to build incident report: %s", err))
+			// logger.Warn(fmt.Sprintf("failed to build incident report: %s", err))
 			return
 		}
 
